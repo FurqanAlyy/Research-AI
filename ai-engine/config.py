@@ -1,0 +1,17 @@
+from pathlib import Path
+
+BASE_DIR = Path(__file__).parent
+MODELS_DIR = BASE_DIR / "models" / "trained"
+DATA_DIR = BASE_DIR / "data"
+
+ST_MODEL = "all-MiniLM-L6-v2"
+EMBEDDING_DIM = 384
+
+CHUNK_SIZE = 800
+CHUNK_OVERLAP = 150
+MAX_CHUNKS = 200
+
+SUMMARY_SENTENCES = 12
+TOP_K_CHUNKS = 5
+TOP_K_PAPERS = 8
+MAX_WEB_RESULTS = 6

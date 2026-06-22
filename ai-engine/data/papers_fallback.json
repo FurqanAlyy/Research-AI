@@ -1,0 +1,330 @@
+[
+  {
+    "id": "1706.03762",
+    "title": "Attention Is All You Need",
+    "authors": ["Vaswani, A.", "Shazeer, N.", "Parmar, N.", "Uszkoreit, J."],
+    "year": "2017",
+    "category": "cs.CL",
+    "abstract": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks. We propose the Transformer, a model architecture based entirely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on machine translation tasks show these models are superior in quality while being more parallelizable and requiring significantly less time to train."
+  },
+  {
+    "id": "1810.04805",
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "authors": ["Devlin, J.", "Chang, M.", "Lee, K.", "Toutanova, K."],
+    "year": "2018",
+    "category": "cs.CL",
+    "abstract": "We introduce BERT, Bidirectional Encoder Representations from Transformers. Unlike recent language representation models, BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context. BERT can be fine-tuned with just one additional output layer to create state-of-the-art models for a wide range of tasks such as question answering and language inference."
+  },
+  {
+    "id": "2005.14165",
+    "title": "Language Models are Few-Shot Learners (GPT-3)",
+    "authors": ["Brown, T.", "Mann, B.", "Ryder, N.", "Subbiah, M."],
+    "year": "2020",
+    "category": "cs.CL",
+    "abstract": "We train a language model with 175 billion parameters and test it in the few-shot setting. For all tasks, GPT-3 is applied without any gradient updates or fine-tuning, with tasks and few-shot demonstrations specified purely via text interaction with the model. GPT-3 achieves strong performance on many NLP datasets, including translation, question-answering, and cloze tasks."
+  },
+  {
+    "id": "1512.03385",
+    "title": "Deep Residual Learning for Image Recognition",
+    "authors": ["He, K.", "Zhang, X.", "Ren, S.", "Sun, J."],
+    "year": "2015",
+    "category": "cs.CV",
+    "abstract": "We present a residual learning framework to ease the training of very deep neural networks. We explicitly reformulate the layers as learning residual functions with reference to the layer inputs, instead of learning unreferenced functions. We provide comprehensive empirical evidence showing that these residual networks are easier to optimize and can gain accuracy from considerably increased depth."
+  },
+  {
+    "id": "1406.2661",
+    "title": "Generative Adversarial Nets",
+    "authors": ["Goodfellow, I.", "Pouget-Abadie, J.", "Mirza, M.", "Xu, B."],
+    "year": "2014",
+    "category": "cs.LG",
+    "abstract": "We propose a framework for estimating generative models via an adversarial process, in which we simultaneously train two models: a generative model G that captures the data distribution, and a discriminative model D that estimates the probability that a sample came from the training data rather than G. The training procedure for G is to maximize the probability of D making a mistake."
+  },
+  {
+    "id": "1301.3666",
+    "title": "Distributed Representations of Words and Phrases and their Compositionality",
+    "authors": ["Mikolov, T.", "Sutskever, I.", "Chen, K.", "Corrado, G."],
+    "year": "2013",
+    "category": "cs.CL",
+    "abstract": "We present several extensions to the Skip-gram model that improve both the quality of the vectors and the training speed. We show that subsampling frequent words results in faster training and significantly better representations of uncommon words. We also describe a simple alternative to the hierarchical softmax called negative sampling."
+  },
+  {
+    "id": "1412.6980",
+    "title": "Adam: A Method for Stochastic Optimization",
+    "authors": ["Kingma, D.", "Ba, J."],
+    "year": "2014",
+    "category": "cs.LG",
+    "abstract": "We introduce Adam, an algorithm for first-order gradient-based optimization of stochastic objective functions, based on adaptive estimates of lower-order moments. The method is straightforward to implement, is computationally efficient, has little memory requirements, is invariant to diagonal rescaling of gradients, and is well suited for problems that are large in terms of data or parameters."
+  },
+  {
+    "id": "1207.0580",
+    "title": "Improving neural networks by preventing co-adaptation of feature detectors (Dropout)",
+    "authors": ["Hinton, G.", "Srivastava, N.", "Krizhevsky, A.", "Sutskever, I."],
+    "year": "2012",
+    "category": "cs.LG",
+    "abstract": "When a large feedforward neural network is trained on a small training set, it typically performs poorly on held-out test data. This overfitting is greatly reduced by randomly omitting half of the feature detectors on each training case. This prevents complex co-adaptations in which a feature detector is only helpful in the context of several other specific feature detectors."
+  },
+  {
+    "id": "1312.6114",
+    "title": "Auto-Encoding Variational Bayes",
+    "authors": ["Kingma, D.", "Welling, M."],
+    "year": "2013",
+    "category": "cs.LG",
+    "abstract": "We introduce a stochastic variational inference and learning algorithm that scales to large datasets and can be applied to intractable cases. We propose a reparameterization of the variational lower bound which yields a tractable estimator that can be optimized using standard stochastic gradient methods."
+  },
+  {
+    "id": "1602.01783",
+    "title": "Mastering the Game of Go with Deep Neural Networks and Tree Search",
+    "authors": ["Silver, D.", "Huang, A.", "Maddison, C.", "Guez, A."],
+    "year": "2016",
+    "category": "cs.AI",
+    "abstract": "The game of Go has long been viewed as the most challenging of classic games for artificial intelligence owing to its enormous search space and the difficulty of evaluating board positions. We introduce a new approach to computer Go that uses value networks to evaluate board positions and policy networks to select moves."
+  },
+  {
+    "id": "2103.00020",
+    "title": "Learning Transferable Visual Models From Natural Language Supervision (CLIP)",
+    "authors": ["Radford, A.", "Kim, J.", "Hallacy, C.", "Ramesh, A."],
+    "year": "2021",
+    "category": "cs.CV",
+    "abstract": "State-of-the-art computer vision systems are trained to predict a fixed set of predetermined object categories. We demonstrate that it is possible to learn directly from raw text about images. We train a model to predict which caption goes with which image, achieving strong zero-shot performance on ImageNet."
+  },
+  {
+    "id": "2112.10752",
+    "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+    "authors": ["Rombach, R.", "Blattmann, A.", "Lorenz, D.", "Esser, P."],
+    "year": "2022",
+    "category": "cs.CV",
+    "abstract": "By decomposing the image formation process into a sequential application of denoising autoencoders, diffusion models achieve state-of-the-art synthesis results on image data. We apply these models in the latent space of powerful pretrained autoencoders to enable training on limited computational resources while retaining quality and flexibility."
+  },
+  {
+    "id": "2010.11929",
+    "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale (ViT)",
+    "authors": ["Dosovitskiy, A.", "Beyer, L.", "Kolesnikov, A.", "Weissenborn, D."],
+    "year": "2020",
+    "category": "cs.CV",
+    "abstract": "While the Transformer architecture has become the de-facto standard for natural language processing tasks, its applications to computer vision remain limited. We show that a pure transformer applied directly to sequences of image patches can perform very well on image classification tasks without relying on CNNs."
+  },
+  {
+    "id": "1910.10683",
+    "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (T5)",
+    "authors": ["Raffel, C.", "Shazeer, N.", "Roberts, A.", "Lee, K."],
+    "year": "2019",
+    "category": "cs.CL",
+    "abstract": "We introduce a unified framework that converts every language problem into a text-to-text format. Our systematic study compares pre-training objectives, architectures, unlabeled datasets, transfer approaches, and other factors to achieve state-of-the-art results on GLUE, SuperGLUE, CNN/DailyMail, and other benchmarks."
+  },
+  {
+    "id": "1907.11692",
+    "title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+    "authors": ["Liu, Y.", "Ott, M.", "Goyal, N.", "Du, J."],
+    "year": "2019",
+    "category": "cs.CL",
+    "abstract": "We present a replication study of BERT pretraining that carefully measures the impact of many key hyperparameters and training data size. We find that BERT was significantly undertrained and can match or exceed the performance of every model published after it by training longer with bigger batches over more data."
+  },
+  {
+    "id": "1509.06461",
+    "title": "Human-level control through deep reinforcement learning (DQN)",
+    "authors": ["Mnih, V.", "Kavukcuoglu, K.", "Silver, D.", "Rusu, A."],
+    "year": "2015",
+    "category": "cs.LG",
+    "abstract": "We present the first deep learning model to successfully learn control policies directly from high-dimensional sensory input using reinforcement learning. The model is a convolutional neural network that is trained with a variant of Q-learning and its input is raw pixels and output is a value function estimating future rewards."
+  },
+  {
+    "id": "1707.06347",
+    "title": "Proximal Policy Optimization Algorithms",
+    "authors": ["Schulman, J.", "Wolski, F.", "Dhariwal, P.", "Radford, A."],
+    "year": "2017",
+    "category": "cs.LG",
+    "abstract": "We propose a family of policy gradient methods for reinforcement learning which alternate between sampling data through interaction with the environment and optimizing a surrogate objective function using stochastic gradient ascent. Our methods have the stability and reliability of trust-region methods but are much simpler to implement."
+  },
+  {
+    "id": "1505.04597",
+    "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+    "authors": ["Ronneberger, O.", "Fischer, P.", "Brox, T."],
+    "year": "2015",
+    "category": "cs.CV",
+    "abstract": "There is a large consent that successful training of deep networks requires many thousands of annotated training samples. We present a network and training strategy that relies on the strong use of data augmentation to use the available annotated samples more efficiently. The architecture consists of a contracting path and an expansive path with skip connections."
+  },
+  {
+    "id": "1506.02640",
+    "title": "You Only Look Once: Unified, Real-Time Object Detection (YOLO)",
+    "authors": ["Redmon, J.", "Divvala, S.", "Girshick, R.", "Farhadi, A."],
+    "year": "2015",
+    "category": "cs.CV",
+    "abstract": "We present YOLO, a new approach to object detection. We reframe object detection as a single regression problem from image pixels to bounding box coordinates and class probabilities. A single neural network predicts bounding boxes and class probabilities directly from full images in one evaluation enabling end-to-end optimization."
+  },
+  {
+    "id": "1905.11946",
+    "title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+    "authors": ["Tan, M.", "Le, Q."],
+    "year": "2019",
+    "category": "cs.LG",
+    "abstract": "Convolutional neural networks are commonly developed at a fixed resource budget and then scaled up for better accuracy if more resources are available. We systematically study model scaling and identify that carefully balancing network depth, width, and resolution can lead to better performance."
+  },
+  {
+    "id": "1908.10084",
+    "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+    "authors": ["Reimers, N.", "Gurevych, I."],
+    "year": "2019",
+    "category": "cs.CL",
+    "abstract": "BERT and RoBERTa have set a new state-of-the-art performance on sentence-pair regression tasks. However, generating sentence embeddings for comparison requires feeding each sentence pair into the network. We present Sentence-BERT, which uses siamese and triplet network structures to derive semantically meaningful sentence embeddings."
+  },
+  {
+    "id": "1702.08734",
+    "title": "Billion-scale similarity search with GPUs (FAISS)",
+    "authors": ["Johnson, J.", "Douze, M.", "Jegou, H."],
+    "year": "2017",
+    "category": "cs.IR",
+    "abstract": "Similarity search in high dimensional spaces is key to many machine learning applications. We present FAISS, a library for efficient similarity search and clustering of dense vectors. It contains algorithms that search in sets of vectors of any size, up to ones that do not fit in RAM. It also contains supporting code for evaluation and parameter tuning."
+  },
+  {
+    "id": "1603.02754",
+    "title": "XGBoost: A Scalable Tree Boosting System",
+    "authors": ["Chen, T.", "Guestrin, C."],
+    "year": "2016",
+    "category": "cs.LG",
+    "abstract": "We describe a scalable end-to-end tree boosting system called XGBoost, which is used widely by data scientists to achieve state-of-the-art results on many machine learning challenges. We propose a novel sparsity-aware algorithm for sparse data and weighted quantile sketch for approximate tree learning."
+  },
+  {
+    "id": "breiman2001random",
+    "title": "Random Forests",
+    "authors": ["Breiman, L."],
+    "year": "2001",
+    "category": "cs.LG",
+    "abstract": "Random forests are a combination of tree predictors such that each tree depends on the values of a random vector sampled independently and with the same distribution for all trees in the forest. The generalization error for forests converges as the number of trees in the forest becomes large."
+  },
+  {
+    "id": "ester1996density",
+    "title": "A density-based algorithm for discovering clusters in large spatial databases with noise (DBSCAN)",
+    "authors": ["Ester, M.", "Kriegel, H.", "Sander, J.", "Xu, X."],
+    "year": "1996",
+    "category": "cs.LG",
+    "abstract": "We present a new clustering algorithm DBSCAN relying on a density-based notion of clusters which is designed to discover clusters of arbitrary shape. DBSCAN requires only one input parameter and supports the user in determining an appropriate value for it. We performed an experimental evaluation of the effectiveness and efficiency of DBSCAN using synthetic data and real world data."
+  },
+  {
+    "id": "1703.03400",
+    "title": "Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks (MAML)",
+    "authors": ["Finn, C.", "Abbeel, P.", "Levine, S."],
+    "year": "2017",
+    "category": "cs.LG",
+    "abstract": "We propose an algorithm for meta-learning that is model-agnostic, in the sense that it is compatible with any model trained with gradient descent and applicable to a variety of different learning problems. Our approach trains the model's initial parameters such that a small number of gradient steps will produce good generalization performance."
+  },
+  {
+    "id": "2102.09544",
+    "title": "Highly accurate protein structure prediction with AlphaFold",
+    "authors": ["Jumper, J.", "Evans, R.", "Pritzel, A.", "Green, T."],
+    "year": "2021",
+    "category": "q-bio.BM",
+    "abstract": "Predicting a protein's structure from its primary sequence has been a grand challenge in biology for the past 50 years. We demonstrate a solution to this challenge by introducing AlphaFold2, an attention-based neural network architecture that achieves accuracy competitive with experimental structure determination methods."
+  },
+  {
+    "id": "1411.4028",
+    "title": "A Quantum Approximate Optimization Algorithm",
+    "authors": ["Farhi, E.", "Goldstone, J.", "Gutmann, S."],
+    "year": "2014",
+    "category": "quant-ph",
+    "abstract": "We introduce a quantum algorithm that produces approximate solutions for combinatorial optimization problems. The algorithm depends on a positive integer p, and the approximation improves as p is increased. The quantum circuit that implements the algorithm consists of unitary operators parametrized by angles."
+  },
+  {
+    "id": "2106.09685",
+    "title": "Decision Transformer: Reinforcement Learning via Sequence Modeling",
+    "authors": ["Chen, L.", "Lu, K.", "Rajeswaran, A.", "Lee, K."],
+    "year": "2021",
+    "category": "cs.LG",
+    "abstract": "We present Decision Transformer, an approach that abstracts reinforcement learning as a conditional sequence modeling problem. This allows us to draw upon the simplicity and scalability of the Transformer architecture, which models the joint distribution over sequences of states, actions, and returns."
+  },
+  {
+    "id": "1611.01578",
+    "title": "Neural Architecture Search with Reinforcement Learning",
+    "authors": ["Zoph, B.", "Le, Q."],
+    "year": "2016",
+    "category": "cs.LG",
+    "abstract": "We use a recurrent network to generate the model descriptions of neural networks and train this RNN with reinforcement learning to maximize the expected accuracy of the generated architectures on a validation set. Using this method we design a novel network architecture that rivals the best human-invented architectures."
+  },
+  {
+    "id": "1502.03167",
+    "title": "Batch Normalization: Accelerating Deep Network Training",
+    "authors": ["Ioffe, S.", "Szegedy, C."],
+    "year": "2015",
+    "category": "cs.LG",
+    "abstract": "Training deep neural networks is complicated by the fact that the distribution of each layer's inputs changes during training. We refer to this phenomenon as internal covariate shift. We address the problem by normalizing layer inputs as a training step, making normalization a part of the model architecture."
+  },
+  {
+    "id": "hochreiter1997long",
+    "title": "Long Short-Term Memory",
+    "authors": ["Hochreiter, S.", "Schmidhuber, J."],
+    "year": "1997",
+    "category": "cs.LG",
+    "abstract": "Learning to store information over extended time intervals by recurrent backpropagation takes a very long time. We introduce an efficient, gradient-based method called Long Short-Term Memory (LSTM). Truncating the gradient where this does not do harm, LSTM can learn to bridge minimal time lags in excess of 1000 discrete time steps."
+  },
+  {
+    "id": "1908.09203",
+    "title": "Language Models are Unsupervised Multitask Learners (GPT-2)",
+    "authors": ["Radford, A.", "Wu, J.", "Child, R.", "Luan, D."],
+    "year": "2019",
+    "category": "cs.CL",
+    "abstract": "We demonstrate that language models begin to learn tasks without any explicit supervision when trained on a new dataset of millions of webpages called WebText. The capacity of the language model is essential to the success of zero-shot task transfer and increasing it improves performance in a log-linear fashion across tasks."
+  },
+  {
+    "id": "2302.13971",
+    "title": "LLaMA: Open and Efficient Foundation Language Models",
+    "authors": ["Touvron, H.", "Lavril, T.", "Izacard, G.", "Martinet, X."],
+    "year": "2023",
+    "category": "cs.CL",
+    "abstract": "We introduce LLaMA, a collection of foundation language models ranging from 7B to 65B parameters trained on trillions of tokens. We show it is possible to train state-of-the-art models using publicly available datasets. LLaMA-13B outperforms GPT-3 on most benchmarks, and LLaMA-65B is competitive with the best models."
+  },
+  {
+    "id": "2307.09288",
+    "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+    "authors": ["Touvron, H.", "Martin, L.", "Stone, K.", "Albert, P."],
+    "year": "2023",
+    "category": "cs.CL",
+    "abstract": "We develop and release Llama 2, a collection of pretrained and fine-tuned large language models ranging in scale from 7 billion to 70 billion parameters. Our fine-tuned models, called Llama 2-Chat, are optimized for dialogue use cases. We describe our approach to fine-tuning and safety improvements and conduct extensive safety evaluations."
+  },
+  {
+    "id": "2204.05149",
+    "title": "Hierarchical Text-Conditional Image Generation with CLIP Latents (DALL-E 2)",
+    "authors": ["Ramesh, A.", "Dhariwal, P.", "Nichol, A.", "Chu, C."],
+    "year": "2022",
+    "category": "cs.CV",
+    "abstract": "Contrastive models like CLIP have been shown to learn robust representations of images that capture both semantics and style. We propose a two-stage model: a prior that generates a CLIP image embedding given a text caption, and a decoder that generates an image conditioned on the image embedding."
+  },
+  {
+    "id": "2212.04356",
+    "title": "Robust Speech Recognition via Large-Scale Weak Supervision (Whisper)",
+    "authors": ["Radford, A.", "Kim, J.", "Xu, T.", "Brockman, G."],
+    "year": "2022",
+    "category": "cs.CL",
+    "abstract": "We study the capabilities of speech processing systems trained simply to predict large amounts of transcripts of audio on the internet. We demonstrate that the combination of this approach and very large model scale allows models to generalize well to standard benchmarks and that robustness to transcription failure modes can be achieved."
+  },
+  {
+    "id": "2304.02643",
+    "title": "Segment Anything",
+    "authors": ["Kirillov, A.", "Mintun, E.", "Ravi, N.", "Mao, H."],
+    "year": "2023",
+    "category": "cs.CV",
+    "abstract": "We introduce the Segment Anything project: a new task, model, and dataset for image segmentation. Using our efficient model in a data collection loop, we built the largest segmentation dataset to date. The resulting model, SAM, generalizes to new types of images and tasks without additional training."
+  },
+  {
+    "id": "2205.01068",
+    "title": "Constitutional AI: Harmlessness from AI Feedback",
+    "authors": ["Bai, Y.", "Kadavath, S.", "Kundu, S.", "Askell, A."],
+    "year": "2022",
+    "category": "cs.AI",
+    "abstract": "We propose Constitutional AI, a method for training a harmless AI assistant without any human labels identifying harmful outputs. We use a set of principles to guide both a supervised learning stage and a reinforcement learning stage, achieving a helpful and harmless assistant without human annotation of harms."
+  },
+  {
+    "id": "1901.07291",
+    "title": "SciBERT: A Pretrained Language Model for Scientific Text",
+    "authors": ["Beltagy, I.", "Lo, K.", "Cohan, A."],
+    "year": "2019",
+    "category": "cs.CL",
+    "abstract": "We release SciBERT, a pretrained language model based on BERT and trained on a large multi-domain corpus of scientific publications. SciBERT significantly outperforms BERT-base on scientific NLP tasks and establishes new state-of-the-art results on a suite of tasks including sequence tagging, sentence classification, and relation classification."
+  },
+  {
+    "id": "2106.04560",
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "authors": ["Hu, E.", "Shen, Y.", "Wallis, P.", "Allen-Zhu, Z."],
+    "year": "2021",
+    "category": "cs.CL",
+    "abstract": "We propose Low-Rank Adaptation (LoRA), which freezes the pretrained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture. LoRA reduces the number of trainable parameters by 10,000 times and the GPU memory requirement by 3 times compared to full fine-tuning."
+  }
+]
